@@ -10,8 +10,12 @@ continue-implementation
 
 ### continue-implementation — Continue implementation and resolve known failures
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
+
+Implementation: `agent/toolset.py:inject_domain_tools fix prevents tools requiring task context from being reintroduced without proper task context`
+
+Tests: `agent/toolset.py test suite (4 tests, all PASS)`
 
